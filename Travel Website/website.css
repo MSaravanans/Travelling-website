@@ -1,0 +1,293 @@
+.log {
+    position: absolute;
+    top: 20px;
+    left: 70%;
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+    font-size: x-large;
+    color: black;
+}
+
+.cars {
+
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.car1 {
+    height: 370px;
+    width: 300px;
+    border: 2px solid rgb(218, 52, 52);
+    border-radius: 8px;
+    justify-items: center;
+}
+
+.car2 {
+    height: 370px;
+    width: 300px;
+    border: 2px solid rgb(218, 49, 49);
+    border-radius: 8px;
+    justify-items: center;
+
+}
+
+.car3 {
+    height: 370px;
+    width: 300px;
+    border: 2px solid rgb(218, 47, 47);
+    border-radius: 8px;
+    justify-items: center;
+}
+
+.car4 {
+    height: 370px;
+    width: 300px;
+    border: 2px solid rgb(218, 42, 42);
+    border-radius: 8px;
+    justify-items: center;
+}
+
+nav a:hover {
+    background-color: rgb(121, 121, 121);
+    border-radius: 5px;
+
+}
+
+.cars,
+h5,
+h6 {
+    font-size: medium;
+}
+
+.cars,
+img {
+    border-radius: 8px;
+
+}
+
+.cars:hover {
+    transform: translate(-5px);
+
+}
+
+.center,
+h3,
+p {
+    justify-items: center;
+}
+
+.center,
+p {
+    font-size: large;
+
+}
+
+.tiruchendur {
+    justify-items: center;
+    margin-top: 80px;
+    font-size: x-large;
+
+}
+
+.box {
+
+    margin-right: 280px;
+    float: right;
+    margin-top: 30px;
+}
+
+.anchor1 {
+    background-color: aqua;
+    height: 30px;
+    width: 150px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 2px 2px 2px;
+    position: relative;
+    bottom: 1000px;
+}
+
+.m1 {
+    margin-top: 90px;
+    margin-left: 20px;
+}
+
+.anchor {
+    background-color: aqua;
+    height: 30px;
+    width: 150px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 2px 2px 2px;
+    position: relative;
+    left: 23px;
+}
+
+.an {
+    background-color: rgb(203, 240, 68);
+    width: 480px;
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+    bottom: -70px;
+    left: 32%;
+
+}
+
+.services {
+    font-size: x-large;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    position: relative;
+    bottom: -80px;
+}
+
+.places {
+    justify-items: center;
+    font-size: x-large;
+    position: relative;
+
+}
+
+.visitors {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    color: antiquewhite;
+    position: relative;
+
+}
+
+.visitors:hover {
+    transform: translate(-5px);
+
+}
+
+.visit1 {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1UGLLN9UVHS8Ix_NdrV3AiNlgrnHvFxOTg&s);
+    justify-items: center;
+    color: rgb(245, 5, 5);
+    font-size: medium;
+    width: 240px;
+}
+
+.visit2 {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtf2yrWzq7tLU5YohN_wrWFrg1C75cDrLYcg&s);
+    width: 300px;
+    justify-items: center;
+    color: rgb(7, 8, 2)
+}
+
+.visit3 {
+    background-image: url(ram.jpg);
+    width: 250px;
+    justify-items: center;
+    color: black;
+}
+
+.visit4 {
+    background-image: url(kan.jpg);
+    width: 250px;
+    justify-items: center;
+}
+
+
+
+.report {
+    height: 400px;
+    width: 600px;
+    padding: 40px;
+
+
+}
+
+.report a {
+    color: blue
+}
+
+.quote {
+
+    width: 620px;
+    justify-items: center;
+    border-radius: 10px;
+    z-index: -1;
+    height: 600px;
+    float: right;
+    position: absolute;
+    bottom: -460%;
+    left: 60%;
+
+}
+
+fieldset {
+    height: 600px;
+    width: 500px;
+    border: 2px solid rgb(245, 209, 209);
+    box-shadow: rgb(210, 248, 235) 5px 5px 5px;
+}
+
+.cor img {
+    position: relative;
+    left: 150px;
+    width: 300px;
+}
+
+.cor {
+    position: relative;
+    left: 50px;
+
+}
+
+.services {
+    background-color: 253900;
+}
+
+.div {
+    position: relative;
+    left: 140px;
+    bottom: 100px;
+}
+
+.cab {
+    position: relative;
+    left: 150px;
+
+}
+
+.hotel {
+    position: relative;
+    right: 100px;
+
+}
+
+.child {
+    position: relative;
+    left: 550px;
+}
+
+
+.footer {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(128, 0, 43, 0.973);
+    color: beige;
+    position: relative;
+    bottom: -230px;
+}
+
+.foot a {
+    font-size: medium;
+    color: aqua;
+
+}
+.ph::placeholder{
+    padding-left: 5px;
+}
+#em::placeholder{
+    padding-left: 5px;
+}

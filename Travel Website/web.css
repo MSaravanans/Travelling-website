@@ -1,0 +1,73 @@
+*{
+    margin:0;
+    padding: 0;
+}
+
+.log{
+    position:absolute;
+    top: 20px;
+    left: 70%;
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+}
+a{
+    text-decoration: none;
+    font-size: x-large;
+    color: black;
+}
+.cars{
+    display: grid;
+    grid-template-columns:repeat(4,1fr) ;
+    position: relative;
+    left: 90px;
+}
+.car1
+{
+    height: 370px;
+    width: 300px;
+    border:2px solid rgb(218, 52, 52);
+    border-radius: 8px;
+    justify-items: center;
+}
+.car2
+{
+    height: 370px;
+    width: 300px;
+    border:2px solid rgb(218, 49, 49);
+    border-radius: 8px;
+    justify-items: center;
+    
+}
+.car3
+{
+    height: 370px;
+    width: 300px;
+    border:2px solid rgb(218, 47, 47);
+    border-radius: 8px;
+    justify-items: center;
+}
+.car4
+{
+    height: 370px;
+    width: 300px;
+    border:2px solid rgb(218, 42, 42);
+    border-radius: 8px;
+    justify-items: center;
+}
+nav a:hover{
+    background-color: rgb(121, 121, 121);
+    border-radius: 5px;
+    
+}
+.cars,h5,h6{
+    font-size: medium; 
+}
+.cars,img{
+    border-radius: 8px;
+    
+}
+.cars:hover{
+    transform: translate(-5px);
+    
+}
